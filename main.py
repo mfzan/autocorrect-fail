@@ -13,11 +13,12 @@ entry, written out as-is.
 import os
 
 # The entry: one line, a love text that autocorrect turns into a
-# resignation letter. The sign-off is what sells it — the sender still
-# thinks they are texting their sweetheart.
+# resignation letter. The ending was tightened: "xoxo" lands harder
+# than spelling the affection out — it proves the sender still thinks
+# they are texting their sweetheart, which is the whole joke.
 ENTRY = (
     "I love you so much, I can't imagine my life without you \u2014 "
-    "please accept this as my two weeks' notice, love you always"
+    "please accept this as my two weeks' notice. xoxo"
 )
 
 OUTPUT_PATH = "/output/entry.txt"
